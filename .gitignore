@@ -1,0 +1,8 @@
+.env
+**pycache**/
+__pycache__/
+*.pyc
+.venv/
+venv/
+tmp_gemini_check.py
+demo_outputs/

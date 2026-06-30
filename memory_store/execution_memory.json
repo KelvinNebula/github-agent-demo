@@ -1,0 +1,2457 @@
+{
+  "runs": [
+    {
+      "timestamp": "2026-06-30T13:45:35.268529Z",
+      "instruction": "Create a bug report issue for login timeout problem with high priority.",
+      "pattern_key": "create_login_timeout_bug",
+      "planned_steps": [
+        {
+          "name": "create_issue",
+          "title": "Login timeout bug report",
+          "body": "A bug report for the login timeout problem. Investigate authentication, connection, and timeout settings.",
+          "labels": [
+            "bug",
+            "high-priority"
+          ],
+          "assignees": []
+        }
+      ],
+      "executed_steps": [
+        {
+          "step": {
+            "name": "create_issue",
+            "title": "Login timeout bug report",
+            "body": "A bug report for the login timeout problem. Investigate authentication, connection, and timeout settings.",
+            "labels": [
+              "bug",
+              "high-priority"
+            ],
+            "assignees": []
+          },
+          "error": "Bad credentials"
+        }
+      ],
+      "success": false,
+      "failed_steps": [
+        {
+          "step": {
+            "name": "create_issue",
+            "title": "Login timeout bug report",
+            "body": "A bug report for the login timeout problem. Investigate authentication, connection, and timeout settings.",
+            "labels": [
+              "bug",
+              "high-priority"
+            ],
+            "assignees": []
+          },
+          "error": "Bad credentials"
+        }
+      ],
+      "api_call_count": 1,
+      "execution_time_seconds": 0.98,
+      "reused_capability_count": 0,
+      "synthesized_capabilities": [],
+      "memory_updates": [],
+      "learning_signal": {
+        "api_call_count": 1,
+        "execution_time_seconds": 0.98,
+        "failure_count": 1,
+        "reused_capability_count": 0
+      }
+    },
+    {
+      "timestamp": "2026-06-30T13:48:32.397269Z",
+      "instruction": "Find all open issues without labels and add the label needs-triage.",
+      "pattern_key": "apply_needs_triage",
+      "planned_steps": [
+        {
+          "name": "list_open_issues"
+        },
+        {
+          "name": "apply_label_to_unlabeled_issues",
+          "label": "needs-triage"
+        }
+      ],
+      "executed_steps": [
+        {
+          "step": {
+            "name": "list_open_issues"
+          },
+          "error": "Bad credentials"
+        }
+      ],
+      "success": false,
+      "failed_steps": [
+        {
+          "step": {
+            "name": "list_open_issues"
+          },
+          "error": "Bad credentials"
+        }
+      ],
+      "api_call_count": 1,
+      "execution_time_seconds": 0.8,
+      "reused_capability_count": 0,
+      "synthesized_capabilities": [],
+      "memory_updates": [],
+      "learning_signal": {
+        "api_call_count": 1,
+        "execution_time_seconds": 0.8,
+        "failure_count": 1,
+        "reused_capability_count": 0
+      }
+    },
+    {
+      "timestamp": "2026-06-30T13:49:28.079363Z",
+      "instruction": "Find all open issues assigned to nobody, group them by priority, and create a weekly triage summary issue.",
+      "pattern_key": "weekly_unassigned_triage",
+      "planned_steps": [
+        {
+          "name": "list_unassigned_issues"
+        },
+        {
+          "name": "create_triage_summary_issue",
+          "summary_title": "Weekly unassigned issue triage summary",
+          "priority_labels": [
+            "high-priority",
+            "medium-priority",
+            "low-priority"
+          ]
+        }
+      ],
+      "executed_steps": [
+        {
+          "step": {
+            "name": "list_unassigned_issues"
+          },
+          "error": "Bad credentials"
+        }
+      ],
+      "success": false,
+      "failed_steps": [
+        {
+          "step": {
+            "name": "list_unassigned_issues"
+          },
+          "error": "Bad credentials"
+        }
+      ],
+      "api_call_count": 1,
+      "execution_time_seconds": 0.73,
+      "reused_capability_count": 0,
+      "synthesized_capabilities": [],
+      "memory_updates": [],
+      "learning_signal": {
+        "api_call_count": 1,
+        "execution_time_seconds": 0.73,
+        "failure_count": 1,
+        "reused_capability_count": 0
+      }
+    },
+    {
+      "timestamp": "2026-06-30T13:51:21.327405Z",
+      "instruction": "hello",
+      "pattern_key": "generic",
+      "planned_steps": [
+        {
+          "name": "create_issue",
+          "title": "hello",
+          "body": "Autonomous agent created this issue from the provided instruction.",
+          "labels": [
+            "automated"
+          ],
+          "assignees": []
+        }
+      ],
+      "executed_steps": [
+        {
+          "step": {
+            "name": "create_issue",
+            "title": "hello",
+            "body": "Autonomous agent created this issue from the provided instruction.",
+            "labels": [
+              "automated"
+            ],
+            "assignees": []
+          },
+          "result": {
+            "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1",
+            "repository_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo",
+            "labels_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/labels{/name}",
+            "comments_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/comments",
+            "events_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/events",
+            "html_url": "https://github.com/KelvinNebula/github-agent-demo/issues/1",
+            "id": 4777373077,
+            "node_id": "I_kwDOTJhE1c8AAAABHMDtlQ",
+            "number": 1,
+            "title": "hello",
+            "user": {
+              "login": "KelvinNebula",
+              "id": 133503894,
+              "node_id": "U_kgDOB_Ublg",
+              "avatar_url": "https://avatars.githubusercontent.com/u/133503894?v=4",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/KelvinNebula",
+              "html_url": "https://github.com/KelvinNebula",
+              "followers_url": "https://api.github.com/users/KelvinNebula/followers",
+              "following_url": "https://api.github.com/users/KelvinNebula/following{/other_user}",
+              "gists_url": "https://api.github.com/users/KelvinNebula/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/KelvinNebula/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/KelvinNebula/subscriptions",
+              "organizations_url": "https://api.github.com/users/KelvinNebula/orgs",
+              "repos_url": "https://api.github.com/users/KelvinNebula/repos",
+              "events_url": "https://api.github.com/users/KelvinNebula/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/KelvinNebula/received_events",
+              "type": "User",
+              "user_view_type": "public",
+              "site_admin": false
+            },
+            "labels": [
+              {
+                "id": 11379291057,
+                "node_id": "LA_kwDOTJhE1c8AAAACpkIzsQ",
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/automated",
+                "name": "automated",
+                "color": "ededed",
+                "default": false,
+                "description": null
+              }
+            ],
+            "state": "open",
+            "locked": false,
+            "assignees": [],
+            "milestone": null,
+            "comments": 0,
+            "created_at": "2026-06-30T13:51:20Z",
+            "updated_at": "2026-06-30T13:51:20Z",
+            "closed_at": null,
+            "assignee": null,
+            "author_association": "OWNER",
+            "active_lock_reason": null,
+            "sub_issues_summary": {
+              "total": 0,
+              "completed": 0,
+              "percent_completed": 0
+            },
+            "issue_dependencies_summary": {
+              "blocked_by": 0,
+              "total_blocked_by": 0,
+              "blocking": 0,
+              "total_blocking": 0
+            },
+            "body": "Autonomous agent created this issue from the provided instruction.",
+            "closed_by": null,
+            "reactions": {
+              "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/reactions",
+              "total_count": 0,
+              "+1": 0,
+              "-1": 0,
+              "laugh": 0,
+              "hooray": 0,
+              "confused": 0,
+              "heart": 0,
+              "rocket": 0,
+              "eyes": 0
+            },
+            "timeline_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/timeline",
+            "performed_via_github_app": null,
+            "state_reason": null,
+            "pinned_comment": null
+          }
+        }
+      ],
+      "success": true,
+      "failed_steps": [],
+      "api_call_count": 1,
+      "execution_time_seconds": 1.47,
+      "reused_capability_count": 0,
+      "synthesized_capabilities": [],
+      "memory_updates": [],
+      "learning_signal": {
+        "api_call_count": 1,
+        "execution_time_seconds": 1.47,
+        "failure_count": 0,
+        "reused_capability_count": 0
+      }
+    },
+    {
+      "timestamp": "2026-06-30T13:56:19.221534Z",
+      "instruction": "Create a bug report issue for login timeout problem with high priority.",
+      "pattern_key": "create_login_timeout_bug",
+      "planned_steps": [
+        {
+          "name": "create_issue",
+          "title": "Login timeout bug report",
+          "body": "A bug report for the login timeout problem. Investigate authentication, connection, and timeout settings.",
+          "labels": [
+            "bug",
+            "high-priority"
+          ],
+          "assignees": []
+        }
+      ],
+      "executed_steps": [
+        {
+          "step": {
+            "name": "create_issue",
+            "title": "Login timeout bug report",
+            "body": "A bug report for the login timeout problem. Investigate authentication, connection, and timeout settings.",
+            "labels": [
+              "bug",
+              "high-priority"
+            ],
+            "assignees": []
+          },
+          "result": {
+            "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2",
+            "repository_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo",
+            "labels_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/labels{/name}",
+            "comments_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/comments",
+            "events_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/events",
+            "html_url": "https://github.com/KelvinNebula/github-agent-demo/issues/2",
+            "id": 4777414925,
+            "node_id": "I_kwDOTJhE1c8AAAABHMGRDQ",
+            "number": 2,
+            "title": "Login timeout bug report",
+            "user": {
+              "login": "KelvinNebula",
+              "id": 133503894,
+              "node_id": "U_kgDOB_Ublg",
+              "avatar_url": "https://avatars.githubusercontent.com/u/133503894?v=4",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/KelvinNebula",
+              "html_url": "https://github.com/KelvinNebula",
+              "followers_url": "https://api.github.com/users/KelvinNebula/followers",
+              "following_url": "https://api.github.com/users/KelvinNebula/following{/other_user}",
+              "gists_url": "https://api.github.com/users/KelvinNebula/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/KelvinNebula/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/KelvinNebula/subscriptions",
+              "organizations_url": "https://api.github.com/users/KelvinNebula/orgs",
+              "repos_url": "https://api.github.com/users/KelvinNebula/repos",
+              "events_url": "https://api.github.com/users/KelvinNebula/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/KelvinNebula/received_events",
+              "type": "User",
+              "user_view_type": "public",
+              "site_admin": false
+            },
+            "labels": [
+              {
+                "id": 11378639699,
+                "node_id": "LA_kwDOTJhE1c8AAAACpjhDUw",
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/bug",
+                "name": "bug",
+                "color": "d73a4a",
+                "default": true,
+                "description": "Something isn't working"
+              },
+              {
+                "id": 11379334809,
+                "node_id": "LA_kwDOTJhE1c8AAAACpkLemQ",
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/high-priority",
+                "name": "high-priority",
+                "color": "ededed",
+                "default": false,
+                "description": null
+              }
+            ],
+            "state": "open",
+            "locked": false,
+            "assignees": [],
+            "milestone": null,
+            "comments": 0,
+            "created_at": "2026-06-30T13:56:18Z",
+            "updated_at": "2026-06-30T13:56:18Z",
+            "closed_at": null,
+            "assignee": null,
+            "author_association": "OWNER",
+            "active_lock_reason": null,
+            "sub_issues_summary": {
+              "total": 0,
+              "completed": 0,
+              "percent_completed": 0
+            },
+            "issue_dependencies_summary": {
+              "blocked_by": 0,
+              "total_blocked_by": 0,
+              "blocking": 0,
+              "total_blocking": 0
+            },
+            "body": "A bug report for the login timeout problem. Investigate authentication, connection, and timeout settings.",
+            "closed_by": null,
+            "reactions": {
+              "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/reactions",
+              "total_count": 0,
+              "+1": 0,
+              "-1": 0,
+              "laugh": 0,
+              "hooray": 0,
+              "confused": 0,
+              "heart": 0,
+              "rocket": 0,
+              "eyes": 0
+            },
+            "timeline_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/timeline",
+            "performed_via_github_app": null,
+            "state_reason": null,
+            "pinned_comment": null
+          }
+        }
+      ],
+      "success": true,
+      "failed_steps": [],
+      "api_call_count": 1,
+      "execution_time_seconds": 1.32,
+      "reused_capability_count": 0,
+      "synthesized_capabilities": [],
+      "memory_updates": [],
+      "learning_signal": {
+        "api_call_count": 1,
+        "execution_time_seconds": 1.32,
+        "failure_count": 0,
+        "reused_capability_count": 0,
+        "previous_api_call_count": 1,
+        "previous_execution_time_seconds": 0.98,
+        "previous_failure_count": 1
+      }
+    },
+    {
+      "timestamp": "2026-06-30T13:56:38.385108Z",
+      "instruction": "Find all open issues without labels and add the label needs-triage.",
+      "pattern_key": "apply_needs_triage",
+      "planned_steps": [
+        {
+          "name": "list_open_issues"
+        },
+        {
+          "name": "apply_label_to_unlabeled_issues",
+          "label": "needs-triage"
+        }
+      ],
+      "executed_steps": [
+        {
+          "step": {
+            "name": "list_open_issues"
+          },
+          "result": [
+            {
+              "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2",
+              "repository_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo",
+              "labels_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/labels{/name}",
+              "comments_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/comments",
+              "events_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/events",
+              "html_url": "https://github.com/KelvinNebula/github-agent-demo/issues/2",
+              "id": 4777414925,
+              "node_id": "I_kwDOTJhE1c8AAAABHMGRDQ",
+              "number": 2,
+              "title": "Login timeout bug report",
+              "user": {
+                "login": "KelvinNebula",
+                "id": 133503894,
+                "node_id": "U_kgDOB_Ublg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/133503894?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/KelvinNebula",
+                "html_url": "https://github.com/KelvinNebula",
+                "followers_url": "https://api.github.com/users/KelvinNebula/followers",
+                "following_url": "https://api.github.com/users/KelvinNebula/following{/other_user}",
+                "gists_url": "https://api.github.com/users/KelvinNebula/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/KelvinNebula/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/KelvinNebula/subscriptions",
+                "organizations_url": "https://api.github.com/users/KelvinNebula/orgs",
+                "repos_url": "https://api.github.com/users/KelvinNebula/repos",
+                "events_url": "https://api.github.com/users/KelvinNebula/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/KelvinNebula/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "labels": [
+                {
+                  "id": 11378639699,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpjhDUw",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/bug",
+                  "name": "bug",
+                  "color": "d73a4a",
+                  "default": true,
+                  "description": "Something isn't working"
+                },
+                {
+                  "id": 11379334809,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpkLemQ",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/high-priority",
+                  "name": "high-priority",
+                  "color": "ededed",
+                  "default": false,
+                  "description": null
+                }
+              ],
+              "state": "open",
+              "locked": false,
+              "assignees": [],
+              "milestone": null,
+              "comments": 0,
+              "created_at": "2026-06-30T13:56:18Z",
+              "updated_at": "2026-06-30T13:56:18Z",
+              "closed_at": null,
+              "assignee": null,
+              "author_association": "OWNER",
+              "active_lock_reason": null,
+              "sub_issues_summary": {
+                "total": 0,
+                "completed": 0,
+                "percent_completed": 0
+              },
+              "issue_dependencies_summary": {
+                "blocked_by": 0,
+                "total_blocked_by": 0,
+                "blocking": 0,
+                "total_blocking": 0
+              },
+              "body": "A bug report for the login timeout problem. Investigate authentication, connection, and timeout settings.",
+              "closed_by": null,
+              "reactions": {
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/reactions",
+                "total_count": 0,
+                "+1": 0,
+                "-1": 0,
+                "laugh": 0,
+                "hooray": 0,
+                "confused": 0,
+                "heart": 0,
+                "rocket": 0,
+                "eyes": 0
+              },
+              "timeline_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/timeline",
+              "performed_via_github_app": null,
+              "state_reason": null,
+              "pinned_comment": null
+            },
+            {
+              "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1",
+              "repository_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo",
+              "labels_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/labels{/name}",
+              "comments_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/comments",
+              "events_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/events",
+              "html_url": "https://github.com/KelvinNebula/github-agent-demo/issues/1",
+              "id": 4777373077,
+              "node_id": "I_kwDOTJhE1c8AAAABHMDtlQ",
+              "number": 1,
+              "title": "hello",
+              "user": {
+                "login": "KelvinNebula",
+                "id": 133503894,
+                "node_id": "U_kgDOB_Ublg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/133503894?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/KelvinNebula",
+                "html_url": "https://github.com/KelvinNebula",
+                "followers_url": "https://api.github.com/users/KelvinNebula/followers",
+                "following_url": "https://api.github.com/users/KelvinNebula/following{/other_user}",
+                "gists_url": "https://api.github.com/users/KelvinNebula/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/KelvinNebula/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/KelvinNebula/subscriptions",
+                "organizations_url": "https://api.github.com/users/KelvinNebula/orgs",
+                "repos_url": "https://api.github.com/users/KelvinNebula/repos",
+                "events_url": "https://api.github.com/users/KelvinNebula/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/KelvinNebula/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "labels": [
+                {
+                  "id": 11379291057,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpkIzsQ",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/automated",
+                  "name": "automated",
+                  "color": "ededed",
+                  "default": false,
+                  "description": null
+                }
+              ],
+              "state": "open",
+              "locked": false,
+              "assignees": [],
+              "milestone": null,
+              "comments": 0,
+              "created_at": "2026-06-30T13:51:20Z",
+              "updated_at": "2026-06-30T13:51:20Z",
+              "closed_at": null,
+              "assignee": null,
+              "author_association": "OWNER",
+              "active_lock_reason": null,
+              "sub_issues_summary": {
+                "total": 0,
+                "completed": 0,
+                "percent_completed": 0
+              },
+              "issue_dependencies_summary": {
+                "blocked_by": 0,
+                "total_blocked_by": 0,
+                "blocking": 0,
+                "total_blocking": 0
+              },
+              "body": "Autonomous agent created this issue from the provided instruction.",
+              "closed_by": null,
+              "reactions": {
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/reactions",
+                "total_count": 0,
+                "+1": 0,
+                "-1": 0,
+                "laugh": 0,
+                "hooray": 0,
+                "confused": 0,
+                "heart": 0,
+                "rocket": 0,
+                "eyes": 0
+              },
+              "timeline_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/timeline",
+              "performed_via_github_app": null,
+              "state_reason": null,
+              "pinned_comment": null
+            }
+          ]
+        },
+        {
+          "step": {
+            "name": "apply_label_to_unlabeled_issues",
+            "label": "needs-triage"
+          },
+          "result": []
+        }
+      ],
+      "success": true,
+      "failed_steps": [],
+      "api_call_count": 2,
+      "execution_time_seconds": 1.47,
+      "reused_capability_count": 0,
+      "synthesized_capabilities": [],
+      "memory_updates": [],
+      "learning_signal": {
+        "api_call_count": 2,
+        "execution_time_seconds": 1.47,
+        "failure_count": 0,
+        "reused_capability_count": 0,
+        "previous_api_call_count": 1,
+        "previous_execution_time_seconds": 0.8,
+        "previous_failure_count": 1
+      }
+    },
+    {
+      "timestamp": "2026-06-30T13:56:56.483875Z",
+      "instruction": "Find all open issues assigned to nobody, group them by priority, and create a weekly triage summary issue.",
+      "pattern_key": "weekly_unassigned_triage",
+      "planned_steps": [
+        {
+          "name": "list_unassigned_issues"
+        },
+        {
+          "name": "create_triage_summary_issue",
+          "summary_title": "Weekly unassigned issue triage summary",
+          "priority_labels": [
+            "high-priority",
+            "medium-priority",
+            "low-priority"
+          ]
+        }
+      ],
+      "executed_steps": [
+        {
+          "step": {
+            "name": "list_unassigned_issues"
+          },
+          "result": [
+            {
+              "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2",
+              "repository_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo",
+              "labels_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/labels{/name}",
+              "comments_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/comments",
+              "events_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/events",
+              "html_url": "https://github.com/KelvinNebula/github-agent-demo/issues/2",
+              "id": 4777414925,
+              "node_id": "I_kwDOTJhE1c8AAAABHMGRDQ",
+              "number": 2,
+              "title": "Login timeout bug report",
+              "user": {
+                "login": "KelvinNebula",
+                "id": 133503894,
+                "node_id": "U_kgDOB_Ublg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/133503894?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/KelvinNebula",
+                "html_url": "https://github.com/KelvinNebula",
+                "followers_url": "https://api.github.com/users/KelvinNebula/followers",
+                "following_url": "https://api.github.com/users/KelvinNebula/following{/other_user}",
+                "gists_url": "https://api.github.com/users/KelvinNebula/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/KelvinNebula/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/KelvinNebula/subscriptions",
+                "organizations_url": "https://api.github.com/users/KelvinNebula/orgs",
+                "repos_url": "https://api.github.com/users/KelvinNebula/repos",
+                "events_url": "https://api.github.com/users/KelvinNebula/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/KelvinNebula/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "labels": [
+                {
+                  "id": 11378639699,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpjhDUw",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/bug",
+                  "name": "bug",
+                  "color": "d73a4a",
+                  "default": true,
+                  "description": "Something isn't working"
+                },
+                {
+                  "id": 11379334809,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpkLemQ",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/high-priority",
+                  "name": "high-priority",
+                  "color": "ededed",
+                  "default": false,
+                  "description": null
+                }
+              ],
+              "state": "open",
+              "locked": false,
+              "assignees": [],
+              "milestone": null,
+              "comments": 0,
+              "created_at": "2026-06-30T13:56:18Z",
+              "updated_at": "2026-06-30T13:56:18Z",
+              "closed_at": null,
+              "assignee": null,
+              "author_association": "OWNER",
+              "active_lock_reason": null,
+              "sub_issues_summary": {
+                "total": 0,
+                "completed": 0,
+                "percent_completed": 0
+              },
+              "issue_dependencies_summary": {
+                "blocked_by": 0,
+                "total_blocked_by": 0,
+                "blocking": 0,
+                "total_blocking": 0
+              },
+              "body": "A bug report for the login timeout problem. Investigate authentication, connection, and timeout settings.",
+              "closed_by": null,
+              "reactions": {
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/reactions",
+                "total_count": 0,
+                "+1": 0,
+                "-1": 0,
+                "laugh": 0,
+                "hooray": 0,
+                "confused": 0,
+                "heart": 0,
+                "rocket": 0,
+                "eyes": 0
+              },
+              "timeline_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/timeline",
+              "performed_via_github_app": null,
+              "state_reason": null,
+              "pinned_comment": null
+            },
+            {
+              "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1",
+              "repository_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo",
+              "labels_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/labels{/name}",
+              "comments_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/comments",
+              "events_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/events",
+              "html_url": "https://github.com/KelvinNebula/github-agent-demo/issues/1",
+              "id": 4777373077,
+              "node_id": "I_kwDOTJhE1c8AAAABHMDtlQ",
+              "number": 1,
+              "title": "hello",
+              "user": {
+                "login": "KelvinNebula",
+                "id": 133503894,
+                "node_id": "U_kgDOB_Ublg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/133503894?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/KelvinNebula",
+                "html_url": "https://github.com/KelvinNebula",
+                "followers_url": "https://api.github.com/users/KelvinNebula/followers",
+                "following_url": "https://api.github.com/users/KelvinNebula/following{/other_user}",
+                "gists_url": "https://api.github.com/users/KelvinNebula/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/KelvinNebula/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/KelvinNebula/subscriptions",
+                "organizations_url": "https://api.github.com/users/KelvinNebula/orgs",
+                "repos_url": "https://api.github.com/users/KelvinNebula/repos",
+                "events_url": "https://api.github.com/users/KelvinNebula/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/KelvinNebula/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "labels": [
+                {
+                  "id": 11379291057,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpkIzsQ",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/automated",
+                  "name": "automated",
+                  "color": "ededed",
+                  "default": false,
+                  "description": null
+                }
+              ],
+              "state": "open",
+              "locked": false,
+              "assignees": [],
+              "milestone": null,
+              "comments": 0,
+              "created_at": "2026-06-30T13:51:20Z",
+              "updated_at": "2026-06-30T13:51:20Z",
+              "closed_at": null,
+              "assignee": null,
+              "author_association": "OWNER",
+              "active_lock_reason": null,
+              "sub_issues_summary": {
+                "total": 0,
+                "completed": 0,
+                "percent_completed": 0
+              },
+              "issue_dependencies_summary": {
+                "blocked_by": 0,
+                "total_blocked_by": 0,
+                "blocking": 0,
+                "total_blocking": 0
+              },
+              "body": "Autonomous agent created this issue from the provided instruction.",
+              "closed_by": null,
+              "reactions": {
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/reactions",
+                "total_count": 0,
+                "+1": 0,
+                "-1": 0,
+                "laugh": 0,
+                "hooray": 0,
+                "confused": 0,
+                "heart": 0,
+                "rocket": 0,
+                "eyes": 0
+              },
+              "timeline_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/timeline",
+              "performed_via_github_app": null,
+              "state_reason": null,
+              "pinned_comment": null
+            }
+          ]
+        },
+        {
+          "step": {
+            "name": "create_triage_summary_issue",
+            "summary_title": "Weekly unassigned issue triage summary",
+            "priority_labels": [
+              "high-priority",
+              "medium-priority",
+              "low-priority"
+            ]
+          },
+          "result": {
+            "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3",
+            "repository_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo",
+            "labels_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3/labels{/name}",
+            "comments_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3/comments",
+            "events_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3/events",
+            "html_url": "https://github.com/KelvinNebula/github-agent-demo/issues/3",
+            "id": 4777420353,
+            "node_id": "I_kwDOTJhE1c8AAAABHMGmQQ",
+            "number": 3,
+            "title": "Weekly unassigned issue triage summary",
+            "user": {
+              "login": "KelvinNebula",
+              "id": 133503894,
+              "node_id": "U_kgDOB_Ublg",
+              "avatar_url": "https://avatars.githubusercontent.com/u/133503894?v=4",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/KelvinNebula",
+              "html_url": "https://github.com/KelvinNebula",
+              "followers_url": "https://api.github.com/users/KelvinNebula/followers",
+              "following_url": "https://api.github.com/users/KelvinNebula/following{/other_user}",
+              "gists_url": "https://api.github.com/users/KelvinNebula/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/KelvinNebula/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/KelvinNebula/subscriptions",
+              "organizations_url": "https://api.github.com/users/KelvinNebula/orgs",
+              "repos_url": "https://api.github.com/users/KelvinNebula/repos",
+              "events_url": "https://api.github.com/users/KelvinNebula/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/KelvinNebula/received_events",
+              "type": "User",
+              "user_view_type": "public",
+              "site_admin": false
+            },
+            "labels": [
+              {
+                "id": 11379340648,
+                "node_id": "LA_kwDOTJhE1c8AAAACpkL1aA",
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/triage-summary",
+                "name": "triage-summary",
+                "color": "ededed",
+                "default": false,
+                "description": null
+              }
+            ],
+            "state": "open",
+            "locked": false,
+            "assignees": [],
+            "milestone": null,
+            "comments": 0,
+            "created_at": "2026-06-30T13:56:55Z",
+            "updated_at": "2026-06-30T13:56:55Z",
+            "closed_at": null,
+            "assignee": null,
+            "author_association": "OWNER",
+            "active_lock_reason": null,
+            "sub_issues_summary": {
+              "total": 0,
+              "completed": 0,
+              "percent_completed": 0
+            },
+            "issue_dependencies_summary": {
+              "blocked_by": 0,
+              "total_blocked_by": 0,
+              "blocking": 0,
+              "total_blocking": 0
+            },
+            "body": "## Weekly Triage Summary\n\n### high-priority\n- #2: Login timeout bug report\n\n### medium-priority\n- No issues found\n\n### low-priority\n- No issues found\n\n### other\n- #1: hello\n",
+            "closed_by": null,
+            "reactions": {
+              "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3/reactions",
+              "total_count": 0,
+              "+1": 0,
+              "-1": 0,
+              "laugh": 0,
+              "hooray": 0,
+              "confused": 0,
+              "heart": 0,
+              "rocket": 0,
+              "eyes": 0
+            },
+            "timeline_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3/timeline",
+            "performed_via_github_app": null,
+            "state_reason": null,
+            "pinned_comment": null
+          }
+        }
+      ],
+      "success": true,
+      "failed_steps": [],
+      "api_call_count": 3,
+      "execution_time_seconds": 2.25,
+      "reused_capability_count": 0,
+      "synthesized_capabilities": [],
+      "memory_updates": [],
+      "learning_signal": {
+        "api_call_count": 3,
+        "execution_time_seconds": 2.25,
+        "failure_count": 0,
+        "reused_capability_count": 0,
+        "previous_api_call_count": 1,
+        "previous_execution_time_seconds": 0.73,
+        "previous_failure_count": 1
+      }
+    },
+    {
+      "timestamp": "2026-06-30T14:12:48.497438Z",
+      "instruction": "Find all open issues without labels and add the label needs-triage.",
+      "pattern_key": "apply_needs_triage",
+      "planned_steps": [
+        {
+          "name": "search-unlabeled-issues",
+          "title": "Search for all open issues without labels",
+          "body": "Use the GitHub search query `is:issue is:open no:label` to identify all issues that are currently open and do not have any labels assigned. Review the results to confirm the scope.",
+          "labels": [],
+          "assignees": [],
+          "label": "discovery",
+          "summary_title": "Identify unlabelled open issues",
+          "priority_labels": []
+        },
+        {
+          "name": "add-needs-triage-label",
+          "title": "Add 'needs-triage' label to identified issues",
+          "body": "For each issue found in the previous step, apply the `needs-triage` label. This can be done individually through the GitHub UI or in bulk using repository automation tools/scripts if many issues are present.",
+          "labels": [
+            "needs-triage"
+          ],
+          "assignees": [],
+          "label": "labeling",
+          "summary_title": "Apply 'needs-triage' label",
+          "priority_labels": []
+        }
+      ],
+      "executed_steps": [
+        {
+          "step": {
+            "name": "search-unlabeled-issues",
+            "title": "Search for all open issues without labels",
+            "body": "Use the GitHub search query `is:issue is:open no:label` to identify all issues that are currently open and do not have any labels assigned. Review the results to confirm the scope.",
+            "labels": [],
+            "assignees": [],
+            "label": "discovery",
+            "summary_title": "Identify unlabelled open issues",
+            "priority_labels": []
+          },
+          "error": "Unknown step name: search-unlabeled-issues"
+        }
+      ],
+      "success": false,
+      "failed_steps": [
+        {
+          "step": {
+            "name": "search-unlabeled-issues",
+            "title": "Search for all open issues without labels",
+            "body": "Use the GitHub search query `is:issue is:open no:label` to identify all issues that are currently open and do not have any labels assigned. Review the results to confirm the scope.",
+            "labels": [],
+            "assignees": [],
+            "label": "discovery",
+            "summary_title": "Identify unlabelled open issues",
+            "priority_labels": []
+          },
+          "error": "Unknown step name: search-unlabeled-issues"
+        }
+      ],
+      "api_call_count": 0,
+      "execution_time_seconds": 10.44,
+      "reused_capability_count": 0,
+      "synthesized_capabilities": [],
+      "memory_updates": [],
+      "learning_signal": {
+        "api_call_count": 0,
+        "execution_time_seconds": 10.44,
+        "failure_count": 1,
+        "reused_capability_count": 0,
+        "previous_api_call_count": 2,
+        "previous_execution_time_seconds": 1.47,
+        "previous_failure_count": 0
+      }
+    },
+    {
+      "timestamp": "2026-06-30T14:17:47.998640Z",
+      "instruction": "Find all open issues without labels and add the label needs-triage.",
+      "pattern_key": "apply_needs_triage",
+      "planned_steps": [
+        {
+          "name": "list_open_issues"
+        },
+        {
+          "name": "apply_label_to_unlabeled_issues",
+          "label": "needs-triage"
+        }
+      ],
+      "executed_steps": [
+        {
+          "step": {
+            "name": "list_open_issues"
+          },
+          "result": [
+            {
+              "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3",
+              "repository_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo",
+              "labels_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3/labels{/name}",
+              "comments_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3/comments",
+              "events_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3/events",
+              "html_url": "https://github.com/KelvinNebula/github-agent-demo/issues/3",
+              "id": 4777420353,
+              "node_id": "I_kwDOTJhE1c8AAAABHMGmQQ",
+              "number": 3,
+              "title": "Weekly unassigned issue triage summary",
+              "user": {
+                "login": "KelvinNebula",
+                "id": 133503894,
+                "node_id": "U_kgDOB_Ublg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/133503894?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/KelvinNebula",
+                "html_url": "https://github.com/KelvinNebula",
+                "followers_url": "https://api.github.com/users/KelvinNebula/followers",
+                "following_url": "https://api.github.com/users/KelvinNebula/following{/other_user}",
+                "gists_url": "https://api.github.com/users/KelvinNebula/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/KelvinNebula/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/KelvinNebula/subscriptions",
+                "organizations_url": "https://api.github.com/users/KelvinNebula/orgs",
+                "repos_url": "https://api.github.com/users/KelvinNebula/repos",
+                "events_url": "https://api.github.com/users/KelvinNebula/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/KelvinNebula/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "labels": [
+                {
+                  "id": 11379340648,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpkL1aA",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/triage-summary",
+                  "name": "triage-summary",
+                  "color": "ededed",
+                  "default": false,
+                  "description": null
+                }
+              ],
+              "state": "open",
+              "locked": false,
+              "assignees": [],
+              "milestone": null,
+              "comments": 0,
+              "created_at": "2026-06-30T13:56:55Z",
+              "updated_at": "2026-06-30T13:56:55Z",
+              "closed_at": null,
+              "assignee": null,
+              "author_association": "OWNER",
+              "active_lock_reason": null,
+              "sub_issues_summary": {
+                "total": 0,
+                "completed": 0,
+                "percent_completed": 0
+              },
+              "issue_dependencies_summary": {
+                "blocked_by": 0,
+                "total_blocked_by": 0,
+                "blocking": 0,
+                "total_blocking": 0
+              },
+              "body": "## Weekly Triage Summary\n\n### high-priority\n- #2: Login timeout bug report\n\n### medium-priority\n- No issues found\n\n### low-priority\n- No issues found\n\n### other\n- #1: hello\n",
+              "closed_by": null,
+              "reactions": {
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3/reactions",
+                "total_count": 0,
+                "+1": 0,
+                "-1": 0,
+                "laugh": 0,
+                "hooray": 0,
+                "confused": 0,
+                "heart": 0,
+                "rocket": 0,
+                "eyes": 0
+              },
+              "timeline_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3/timeline",
+              "performed_via_github_app": null,
+              "state_reason": null,
+              "pinned_comment": null
+            },
+            {
+              "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2",
+              "repository_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo",
+              "labels_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/labels{/name}",
+              "comments_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/comments",
+              "events_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/events",
+              "html_url": "https://github.com/KelvinNebula/github-agent-demo/issues/2",
+              "id": 4777414925,
+              "node_id": "I_kwDOTJhE1c8AAAABHMGRDQ",
+              "number": 2,
+              "title": "Login timeout bug report",
+              "user": {
+                "login": "KelvinNebula",
+                "id": 133503894,
+                "node_id": "U_kgDOB_Ublg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/133503894?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/KelvinNebula",
+                "html_url": "https://github.com/KelvinNebula",
+                "followers_url": "https://api.github.com/users/KelvinNebula/followers",
+                "following_url": "https://api.github.com/users/KelvinNebula/following{/other_user}",
+                "gists_url": "https://api.github.com/users/KelvinNebula/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/KelvinNebula/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/KelvinNebula/subscriptions",
+                "organizations_url": "https://api.github.com/users/KelvinNebula/orgs",
+                "repos_url": "https://api.github.com/users/KelvinNebula/repos",
+                "events_url": "https://api.github.com/users/KelvinNebula/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/KelvinNebula/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "labels": [
+                {
+                  "id": 11378639699,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpjhDUw",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/bug",
+                  "name": "bug",
+                  "color": "d73a4a",
+                  "default": true,
+                  "description": "Something isn't working"
+                },
+                {
+                  "id": 11379334809,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpkLemQ",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/high-priority",
+                  "name": "high-priority",
+                  "color": "ededed",
+                  "default": false,
+                  "description": null
+                }
+              ],
+              "state": "open",
+              "locked": false,
+              "assignees": [],
+              "milestone": null,
+              "comments": 0,
+              "created_at": "2026-06-30T13:56:18Z",
+              "updated_at": "2026-06-30T13:56:18Z",
+              "closed_at": null,
+              "assignee": null,
+              "author_association": "OWNER",
+              "active_lock_reason": null,
+              "sub_issues_summary": {
+                "total": 0,
+                "completed": 0,
+                "percent_completed": 0
+              },
+              "issue_dependencies_summary": {
+                "blocked_by": 0,
+                "total_blocked_by": 0,
+                "blocking": 0,
+                "total_blocking": 0
+              },
+              "body": "A bug report for the login timeout problem. Investigate authentication, connection, and timeout settings.",
+              "closed_by": null,
+              "reactions": {
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/reactions",
+                "total_count": 0,
+                "+1": 0,
+                "-1": 0,
+                "laugh": 0,
+                "hooray": 0,
+                "confused": 0,
+                "heart": 0,
+                "rocket": 0,
+                "eyes": 0
+              },
+              "timeline_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/timeline",
+              "performed_via_github_app": null,
+              "state_reason": null,
+              "pinned_comment": null
+            },
+            {
+              "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1",
+              "repository_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo",
+              "labels_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/labels{/name}",
+              "comments_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/comments",
+              "events_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/events",
+              "html_url": "https://github.com/KelvinNebula/github-agent-demo/issues/1",
+              "id": 4777373077,
+              "node_id": "I_kwDOTJhE1c8AAAABHMDtlQ",
+              "number": 1,
+              "title": "hello",
+              "user": {
+                "login": "KelvinNebula",
+                "id": 133503894,
+                "node_id": "U_kgDOB_Ublg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/133503894?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/KelvinNebula",
+                "html_url": "https://github.com/KelvinNebula",
+                "followers_url": "https://api.github.com/users/KelvinNebula/followers",
+                "following_url": "https://api.github.com/users/KelvinNebula/following{/other_user}",
+                "gists_url": "https://api.github.com/users/KelvinNebula/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/KelvinNebula/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/KelvinNebula/subscriptions",
+                "organizations_url": "https://api.github.com/users/KelvinNebula/orgs",
+                "repos_url": "https://api.github.com/users/KelvinNebula/repos",
+                "events_url": "https://api.github.com/users/KelvinNebula/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/KelvinNebula/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "labels": [
+                {
+                  "id": 11379291057,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpkIzsQ",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/automated",
+                  "name": "automated",
+                  "color": "ededed",
+                  "default": false,
+                  "description": null
+                }
+              ],
+              "state": "open",
+              "locked": false,
+              "assignees": [],
+              "milestone": null,
+              "comments": 0,
+              "created_at": "2026-06-30T13:51:20Z",
+              "updated_at": "2026-06-30T13:51:20Z",
+              "closed_at": null,
+              "assignee": null,
+              "author_association": "OWNER",
+              "active_lock_reason": null,
+              "sub_issues_summary": {
+                "total": 0,
+                "completed": 0,
+                "percent_completed": 0
+              },
+              "issue_dependencies_summary": {
+                "blocked_by": 0,
+                "total_blocked_by": 0,
+                "blocking": 0,
+                "total_blocking": 0
+              },
+              "body": "Autonomous agent created this issue from the provided instruction.",
+              "closed_by": null,
+              "reactions": {
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/reactions",
+                "total_count": 0,
+                "+1": 0,
+                "-1": 0,
+                "laugh": 0,
+                "hooray": 0,
+                "confused": 0,
+                "heart": 0,
+                "rocket": 0,
+                "eyes": 0
+              },
+              "timeline_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/timeline",
+              "performed_via_github_app": null,
+              "state_reason": null,
+              "pinned_comment": null
+            }
+          ]
+        },
+        {
+          "step": {
+            "name": "apply_label_to_unlabeled_issues",
+            "label": "needs-triage"
+          },
+          "result": []
+        }
+      ],
+      "success": true,
+      "failed_steps": [],
+      "api_call_count": 2,
+      "execution_time_seconds": 1.44,
+      "reused_capability_count": 0,
+      "synthesized_capabilities": [],
+      "memory_updates": [],
+      "learning_signal": {
+        "api_call_count": 2,
+        "execution_time_seconds": 1.44,
+        "failure_count": 0,
+        "reused_capability_count": 0,
+        "previous_api_call_count": 0,
+        "previous_execution_time_seconds": 10.44,
+        "previous_failure_count": 1
+      }
+    },
+    {
+      "timestamp": "2026-06-30T14:22:37.133365Z",
+      "instruction": "Find all open issues without labels and add the label needs-triage.",
+      "pattern_key": "apply_needs_triage",
+      "planned_steps": [
+        {
+          "name": "Identify and Label Unlabeled Issues",
+          "title": "Add 'needs-triage' label to all open issues without labels",
+          "body": "Perform a GitHub search using the query `is:issue is:open no:label` to find all open issues that currently lack any labels. For each identified issue, add the `needs-triage` label. This ensures all issues enter the standard triage workflow.",
+          "labels": [
+            "maintenance",
+            "triage-workflow",
+            "automation"
+          ],
+          "assignees": [
+            "octocat"
+          ],
+          "label": "needs-triage",
+          "summary_title": "Automate labeling of unlabeled open issues",
+          "priority_labels": [
+            "p2"
+          ]
+        }
+      ],
+      "executed_steps": [
+        {
+          "step": {
+            "name": "Identify and Label Unlabeled Issues",
+            "title": "Add 'needs-triage' label to all open issues without labels",
+            "body": "Perform a GitHub search using the query `is:issue is:open no:label` to find all open issues that currently lack any labels. For each identified issue, add the `needs-triage` label. This ensures all issues enter the standard triage workflow.",
+            "labels": [
+              "maintenance",
+              "triage-workflow",
+              "automation"
+            ],
+            "assignees": [
+              "octocat"
+            ],
+            "label": "needs-triage",
+            "summary_title": "Automate labeling of unlabeled open issues",
+            "priority_labels": [
+              "p2"
+            ]
+          },
+          "error": "Unknown step name: Identify and Label Unlabeled Issues"
+        }
+      ],
+      "success": false,
+      "failed_steps": [
+        {
+          "step": {
+            "name": "Identify and Label Unlabeled Issues",
+            "title": "Add 'needs-triage' label to all open issues without labels",
+            "body": "Perform a GitHub search using the query `is:issue is:open no:label` to find all open issues that currently lack any labels. For each identified issue, add the `needs-triage` label. This ensures all issues enter the standard triage workflow.",
+            "labels": [
+              "maintenance",
+              "triage-workflow",
+              "automation"
+            ],
+            "assignees": [
+              "octocat"
+            ],
+            "label": "needs-triage",
+            "summary_title": "Automate labeling of unlabeled open issues",
+            "priority_labels": [
+              "p2"
+            ]
+          },
+          "error": "Unknown step name: Identify and Label Unlabeled Issues"
+        }
+      ],
+      "api_call_count": 0,
+      "execution_time_seconds": 9.12,
+      "reused_capability_count": 0,
+      "synthesized_capabilities": [],
+      "memory_updates": [],
+      "learning_signal": {
+        "api_call_count": 0,
+        "execution_time_seconds": 9.12,
+        "failure_count": 1,
+        "reused_capability_count": 0,
+        "previous_api_call_count": 2,
+        "previous_execution_time_seconds": 1.44,
+        "previous_failure_count": 0
+      }
+    },
+    {
+      "timestamp": "2026-06-30T14:29:49.309996Z",
+      "instruction": "Create a bug report issue for login timeout problem with high priority.",
+      "pattern_key": "create_login_timeout_bug",
+      "planned_steps": [
+        {
+          "name": "create_issue",
+          "title": "Login timeout bug report",
+          "body": "A bug report for the login timeout problem. Investigate authentication, connection, and timeout settings.",
+          "labels": [
+            "bug",
+            "high-priority"
+          ],
+          "assignees": []
+        }
+      ],
+      "executed_steps": [
+        {
+          "step": {
+            "name": "create_issue",
+            "title": "Login timeout bug report",
+            "body": "A bug report for the login timeout problem. Investigate authentication, connection, and timeout settings.",
+            "labels": [
+              "bug",
+              "high-priority"
+            ],
+            "assignees": []
+          },
+          "result": {
+            "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/4",
+            "repository_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo",
+            "labels_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/4/labels{/name}",
+            "comments_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/4/comments",
+            "events_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/4/events",
+            "html_url": "https://github.com/KelvinNebula/github-agent-demo/issues/4",
+            "id": 4777677818,
+            "node_id": "I_kwDOTJhE1c8AAAABHMWT-g",
+            "number": 4,
+            "title": "Login timeout bug report",
+            "user": {
+              "login": "KelvinNebula",
+              "id": 133503894,
+              "node_id": "U_kgDOB_Ublg",
+              "avatar_url": "https://avatars.githubusercontent.com/u/133503894?v=4",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/KelvinNebula",
+              "html_url": "https://github.com/KelvinNebula",
+              "followers_url": "https://api.github.com/users/KelvinNebula/followers",
+              "following_url": "https://api.github.com/users/KelvinNebula/following{/other_user}",
+              "gists_url": "https://api.github.com/users/KelvinNebula/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/KelvinNebula/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/KelvinNebula/subscriptions",
+              "organizations_url": "https://api.github.com/users/KelvinNebula/orgs",
+              "repos_url": "https://api.github.com/users/KelvinNebula/repos",
+              "events_url": "https://api.github.com/users/KelvinNebula/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/KelvinNebula/received_events",
+              "type": "User",
+              "user_view_type": "public",
+              "site_admin": false
+            },
+            "labels": [
+              {
+                "id": 11378639699,
+                "node_id": "LA_kwDOTJhE1c8AAAACpjhDUw",
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/bug",
+                "name": "bug",
+                "color": "d73a4a",
+                "default": true,
+                "description": "Something isn't working"
+              },
+              {
+                "id": 11379334809,
+                "node_id": "LA_kwDOTJhE1c8AAAACpkLemQ",
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/high-priority",
+                "name": "high-priority",
+                "color": "ededed",
+                "default": false,
+                "description": null
+              }
+            ],
+            "state": "open",
+            "locked": false,
+            "assignees": [],
+            "milestone": null,
+            "comments": 0,
+            "created_at": "2026-06-30T14:29:48Z",
+            "updated_at": "2026-06-30T14:29:48Z",
+            "closed_at": null,
+            "assignee": null,
+            "author_association": "OWNER",
+            "active_lock_reason": null,
+            "sub_issues_summary": {
+              "total": 0,
+              "completed": 0,
+              "percent_completed": 0
+            },
+            "issue_dependencies_summary": {
+              "blocked_by": 0,
+              "total_blocked_by": 0,
+              "blocking": 0,
+              "total_blocking": 0
+            },
+            "body": "A bug report for the login timeout problem. Investigate authentication, connection, and timeout settings.",
+            "closed_by": null,
+            "reactions": {
+              "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/4/reactions",
+              "total_count": 0,
+              "+1": 0,
+              "-1": 0,
+              "laugh": 0,
+              "hooray": 0,
+              "confused": 0,
+              "heart": 0,
+              "rocket": 0,
+              "eyes": 0
+            },
+            "timeline_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/4/timeline",
+            "performed_via_github_app": null,
+            "state_reason": null,
+            "pinned_comment": null
+          }
+        }
+      ],
+      "success": true,
+      "failed_steps": [],
+      "api_call_count": 1,
+      "execution_time_seconds": 1.01,
+      "reused_capability_count": 0,
+      "synthesized_capabilities": [],
+      "memory_updates": [],
+      "learning_signal": {
+        "api_call_count": 1,
+        "execution_time_seconds": 1.01,
+        "failure_count": 0,
+        "reused_capability_count": 0,
+        "previous_api_call_count": 1,
+        "previous_execution_time_seconds": 1.32,
+        "previous_failure_count": 0
+      }
+    },
+    {
+      "timestamp": "2026-06-30T14:30:01.667306Z",
+      "instruction": "Find all open issues without labels and add the label needs-triage.",
+      "pattern_key": "apply_needs_triage",
+      "planned_steps": [
+        {
+          "name": "list_open_issues"
+        },
+        {
+          "name": "apply_label_to_unlabeled_issues",
+          "label": "needs-triage"
+        }
+      ],
+      "executed_steps": [
+        {
+          "step": {
+            "name": "list_open_issues"
+          },
+          "result": [
+            {
+              "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/4",
+              "repository_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo",
+              "labels_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/4/labels{/name}",
+              "comments_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/4/comments",
+              "events_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/4/events",
+              "html_url": "https://github.com/KelvinNebula/github-agent-demo/issues/4",
+              "id": 4777677818,
+              "node_id": "I_kwDOTJhE1c8AAAABHMWT-g",
+              "number": 4,
+              "title": "Login timeout bug report",
+              "user": {
+                "login": "KelvinNebula",
+                "id": 133503894,
+                "node_id": "U_kgDOB_Ublg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/133503894?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/KelvinNebula",
+                "html_url": "https://github.com/KelvinNebula",
+                "followers_url": "https://api.github.com/users/KelvinNebula/followers",
+                "following_url": "https://api.github.com/users/KelvinNebula/following{/other_user}",
+                "gists_url": "https://api.github.com/users/KelvinNebula/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/KelvinNebula/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/KelvinNebula/subscriptions",
+                "organizations_url": "https://api.github.com/users/KelvinNebula/orgs",
+                "repos_url": "https://api.github.com/users/KelvinNebula/repos",
+                "events_url": "https://api.github.com/users/KelvinNebula/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/KelvinNebula/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "labels": [
+                {
+                  "id": 11378639699,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpjhDUw",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/bug",
+                  "name": "bug",
+                  "color": "d73a4a",
+                  "default": true,
+                  "description": "Something isn't working"
+                },
+                {
+                  "id": 11379334809,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpkLemQ",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/high-priority",
+                  "name": "high-priority",
+                  "color": "ededed",
+                  "default": false,
+                  "description": null
+                }
+              ],
+              "state": "open",
+              "locked": false,
+              "assignees": [],
+              "milestone": null,
+              "comments": 0,
+              "created_at": "2026-06-30T14:29:48Z",
+              "updated_at": "2026-06-30T14:29:48Z",
+              "closed_at": null,
+              "assignee": null,
+              "author_association": "OWNER",
+              "active_lock_reason": null,
+              "sub_issues_summary": {
+                "total": 0,
+                "completed": 0,
+                "percent_completed": 0
+              },
+              "issue_dependencies_summary": {
+                "blocked_by": 0,
+                "total_blocked_by": 0,
+                "blocking": 0,
+                "total_blocking": 0
+              },
+              "body": "A bug report for the login timeout problem. Investigate authentication, connection, and timeout settings.",
+              "closed_by": null,
+              "reactions": {
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/4/reactions",
+                "total_count": 0,
+                "+1": 0,
+                "-1": 0,
+                "laugh": 0,
+                "hooray": 0,
+                "confused": 0,
+                "heart": 0,
+                "rocket": 0,
+                "eyes": 0
+              },
+              "timeline_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/4/timeline",
+              "performed_via_github_app": null,
+              "state_reason": null,
+              "pinned_comment": null
+            },
+            {
+              "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3",
+              "repository_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo",
+              "labels_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3/labels{/name}",
+              "comments_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3/comments",
+              "events_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3/events",
+              "html_url": "https://github.com/KelvinNebula/github-agent-demo/issues/3",
+              "id": 4777420353,
+              "node_id": "I_kwDOTJhE1c8AAAABHMGmQQ",
+              "number": 3,
+              "title": "Weekly unassigned issue triage summary",
+              "user": {
+                "login": "KelvinNebula",
+                "id": 133503894,
+                "node_id": "U_kgDOB_Ublg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/133503894?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/KelvinNebula",
+                "html_url": "https://github.com/KelvinNebula",
+                "followers_url": "https://api.github.com/users/KelvinNebula/followers",
+                "following_url": "https://api.github.com/users/KelvinNebula/following{/other_user}",
+                "gists_url": "https://api.github.com/users/KelvinNebula/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/KelvinNebula/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/KelvinNebula/subscriptions",
+                "organizations_url": "https://api.github.com/users/KelvinNebula/orgs",
+                "repos_url": "https://api.github.com/users/KelvinNebula/repos",
+                "events_url": "https://api.github.com/users/KelvinNebula/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/KelvinNebula/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "labels": [
+                {
+                  "id": 11379340648,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpkL1aA",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/triage-summary",
+                  "name": "triage-summary",
+                  "color": "ededed",
+                  "default": false,
+                  "description": null
+                }
+              ],
+              "state": "open",
+              "locked": false,
+              "assignees": [],
+              "milestone": null,
+              "comments": 0,
+              "created_at": "2026-06-30T13:56:55Z",
+              "updated_at": "2026-06-30T13:56:55Z",
+              "closed_at": null,
+              "assignee": null,
+              "author_association": "OWNER",
+              "active_lock_reason": null,
+              "sub_issues_summary": {
+                "total": 0,
+                "completed": 0,
+                "percent_completed": 0
+              },
+              "issue_dependencies_summary": {
+                "blocked_by": 0,
+                "total_blocked_by": 0,
+                "blocking": 0,
+                "total_blocking": 0
+              },
+              "body": "## Weekly Triage Summary\n\n### high-priority\n- #2: Login timeout bug report\n\n### medium-priority\n- No issues found\n\n### low-priority\n- No issues found\n\n### other\n- #1: hello\n",
+              "closed_by": null,
+              "reactions": {
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3/reactions",
+                "total_count": 0,
+                "+1": 0,
+                "-1": 0,
+                "laugh": 0,
+                "hooray": 0,
+                "confused": 0,
+                "heart": 0,
+                "rocket": 0,
+                "eyes": 0
+              },
+              "timeline_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3/timeline",
+              "performed_via_github_app": null,
+              "state_reason": null,
+              "pinned_comment": null
+            },
+            {
+              "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2",
+              "repository_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo",
+              "labels_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/labels{/name}",
+              "comments_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/comments",
+              "events_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/events",
+              "html_url": "https://github.com/KelvinNebula/github-agent-demo/issues/2",
+              "id": 4777414925,
+              "node_id": "I_kwDOTJhE1c8AAAABHMGRDQ",
+              "number": 2,
+              "title": "Login timeout bug report",
+              "user": {
+                "login": "KelvinNebula",
+                "id": 133503894,
+                "node_id": "U_kgDOB_Ublg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/133503894?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/KelvinNebula",
+                "html_url": "https://github.com/KelvinNebula",
+                "followers_url": "https://api.github.com/users/KelvinNebula/followers",
+                "following_url": "https://api.github.com/users/KelvinNebula/following{/other_user}",
+                "gists_url": "https://api.github.com/users/KelvinNebula/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/KelvinNebula/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/KelvinNebula/subscriptions",
+                "organizations_url": "https://api.github.com/users/KelvinNebula/orgs",
+                "repos_url": "https://api.github.com/users/KelvinNebula/repos",
+                "events_url": "https://api.github.com/users/KelvinNebula/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/KelvinNebula/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "labels": [
+                {
+                  "id": 11378639699,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpjhDUw",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/bug",
+                  "name": "bug",
+                  "color": "d73a4a",
+                  "default": true,
+                  "description": "Something isn't working"
+                },
+                {
+                  "id": 11379334809,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpkLemQ",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/high-priority",
+                  "name": "high-priority",
+                  "color": "ededed",
+                  "default": false,
+                  "description": null
+                }
+              ],
+              "state": "open",
+              "locked": false,
+              "assignees": [],
+              "milestone": null,
+              "comments": 0,
+              "created_at": "2026-06-30T13:56:18Z",
+              "updated_at": "2026-06-30T13:56:18Z",
+              "closed_at": null,
+              "assignee": null,
+              "author_association": "OWNER",
+              "active_lock_reason": null,
+              "sub_issues_summary": {
+                "total": 0,
+                "completed": 0,
+                "percent_completed": 0
+              },
+              "issue_dependencies_summary": {
+                "blocked_by": 0,
+                "total_blocked_by": 0,
+                "blocking": 0,
+                "total_blocking": 0
+              },
+              "body": "A bug report for the login timeout problem. Investigate authentication, connection, and timeout settings.",
+              "closed_by": null,
+              "reactions": {
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/reactions",
+                "total_count": 0,
+                "+1": 0,
+                "-1": 0,
+                "laugh": 0,
+                "hooray": 0,
+                "confused": 0,
+                "heart": 0,
+                "rocket": 0,
+                "eyes": 0
+              },
+              "timeline_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/timeline",
+              "performed_via_github_app": null,
+              "state_reason": null,
+              "pinned_comment": null
+            },
+            {
+              "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1",
+              "repository_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo",
+              "labels_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/labels{/name}",
+              "comments_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/comments",
+              "events_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/events",
+              "html_url": "https://github.com/KelvinNebula/github-agent-demo/issues/1",
+              "id": 4777373077,
+              "node_id": "I_kwDOTJhE1c8AAAABHMDtlQ",
+              "number": 1,
+              "title": "hello",
+              "user": {
+                "login": "KelvinNebula",
+                "id": 133503894,
+                "node_id": "U_kgDOB_Ublg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/133503894?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/KelvinNebula",
+                "html_url": "https://github.com/KelvinNebula",
+                "followers_url": "https://api.github.com/users/KelvinNebula/followers",
+                "following_url": "https://api.github.com/users/KelvinNebula/following{/other_user}",
+                "gists_url": "https://api.github.com/users/KelvinNebula/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/KelvinNebula/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/KelvinNebula/subscriptions",
+                "organizations_url": "https://api.github.com/users/KelvinNebula/orgs",
+                "repos_url": "https://api.github.com/users/KelvinNebula/repos",
+                "events_url": "https://api.github.com/users/KelvinNebula/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/KelvinNebula/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "labels": [
+                {
+                  "id": 11379291057,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpkIzsQ",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/automated",
+                  "name": "automated",
+                  "color": "ededed",
+                  "default": false,
+                  "description": null
+                }
+              ],
+              "state": "open",
+              "locked": false,
+              "assignees": [],
+              "milestone": null,
+              "comments": 0,
+              "created_at": "2026-06-30T13:51:20Z",
+              "updated_at": "2026-06-30T13:51:20Z",
+              "closed_at": null,
+              "assignee": null,
+              "author_association": "OWNER",
+              "active_lock_reason": null,
+              "sub_issues_summary": {
+                "total": 0,
+                "completed": 0,
+                "percent_completed": 0
+              },
+              "issue_dependencies_summary": {
+                "blocked_by": 0,
+                "total_blocked_by": 0,
+                "blocking": 0,
+                "total_blocking": 0
+              },
+              "body": "Autonomous agent created this issue from the provided instruction.",
+              "closed_by": null,
+              "reactions": {
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/reactions",
+                "total_count": 0,
+                "+1": 0,
+                "-1": 0,
+                "laugh": 0,
+                "hooray": 0,
+                "confused": 0,
+                "heart": 0,
+                "rocket": 0,
+                "eyes": 0
+              },
+              "timeline_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/timeline",
+              "performed_via_github_app": null,
+              "state_reason": null,
+              "pinned_comment": null
+            }
+          ]
+        },
+        {
+          "step": {
+            "name": "apply_label_to_unlabeled_issues",
+            "label": "needs-triage"
+          },
+          "result": []
+        }
+      ],
+      "success": true,
+      "failed_steps": [],
+      "api_call_count": 2,
+      "execution_time_seconds": 1.39,
+      "reused_capability_count": 0,
+      "synthesized_capabilities": [],
+      "memory_updates": [],
+      "learning_signal": {
+        "api_call_count": 2,
+        "execution_time_seconds": 1.39,
+        "failure_count": 0,
+        "reused_capability_count": 0,
+        "previous_api_call_count": 0,
+        "previous_execution_time_seconds": 9.12,
+        "previous_failure_count": 1
+      }
+    },
+    {
+      "timestamp": "2026-06-30T14:30:09.483960Z",
+      "instruction": "Find all open issues assigned to nobody, group them by priority, and create a weekly triage summary issue.",
+      "pattern_key": "weekly_unassigned_triage",
+      "planned_steps": [
+        {
+          "name": "list_unassigned_issues"
+        },
+        {
+          "name": "create_triage_summary_issue",
+          "summary_title": "Weekly unassigned issue triage summary",
+          "priority_labels": [
+            "high-priority",
+            "medium-priority",
+            "low-priority"
+          ]
+        }
+      ],
+      "executed_steps": [
+        {
+          "step": {
+            "name": "list_unassigned_issues"
+          },
+          "result": [
+            {
+              "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/4",
+              "repository_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo",
+              "labels_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/4/labels{/name}",
+              "comments_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/4/comments",
+              "events_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/4/events",
+              "html_url": "https://github.com/KelvinNebula/github-agent-demo/issues/4",
+              "id": 4777677818,
+              "node_id": "I_kwDOTJhE1c8AAAABHMWT-g",
+              "number": 4,
+              "title": "Login timeout bug report",
+              "user": {
+                "login": "KelvinNebula",
+                "id": 133503894,
+                "node_id": "U_kgDOB_Ublg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/133503894?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/KelvinNebula",
+                "html_url": "https://github.com/KelvinNebula",
+                "followers_url": "https://api.github.com/users/KelvinNebula/followers",
+                "following_url": "https://api.github.com/users/KelvinNebula/following{/other_user}",
+                "gists_url": "https://api.github.com/users/KelvinNebula/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/KelvinNebula/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/KelvinNebula/subscriptions",
+                "organizations_url": "https://api.github.com/users/KelvinNebula/orgs",
+                "repos_url": "https://api.github.com/users/KelvinNebula/repos",
+                "events_url": "https://api.github.com/users/KelvinNebula/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/KelvinNebula/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "labels": [
+                {
+                  "id": 11378639699,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpjhDUw",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/bug",
+                  "name": "bug",
+                  "color": "d73a4a",
+                  "default": true,
+                  "description": "Something isn't working"
+                },
+                {
+                  "id": 11379334809,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpkLemQ",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/high-priority",
+                  "name": "high-priority",
+                  "color": "ededed",
+                  "default": false,
+                  "description": null
+                }
+              ],
+              "state": "open",
+              "locked": false,
+              "assignees": [],
+              "milestone": null,
+              "comments": 0,
+              "created_at": "2026-06-30T14:29:48Z",
+              "updated_at": "2026-06-30T14:29:48Z",
+              "closed_at": null,
+              "assignee": null,
+              "author_association": "OWNER",
+              "active_lock_reason": null,
+              "sub_issues_summary": {
+                "total": 0,
+                "completed": 0,
+                "percent_completed": 0
+              },
+              "issue_dependencies_summary": {
+                "blocked_by": 0,
+                "total_blocked_by": 0,
+                "blocking": 0,
+                "total_blocking": 0
+              },
+              "body": "A bug report for the login timeout problem. Investigate authentication, connection, and timeout settings.",
+              "closed_by": null,
+              "reactions": {
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/4/reactions",
+                "total_count": 0,
+                "+1": 0,
+                "-1": 0,
+                "laugh": 0,
+                "hooray": 0,
+                "confused": 0,
+                "heart": 0,
+                "rocket": 0,
+                "eyes": 0
+              },
+              "timeline_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/4/timeline",
+              "performed_via_github_app": null,
+              "state_reason": null,
+              "pinned_comment": null
+            },
+            {
+              "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3",
+              "repository_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo",
+              "labels_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3/labels{/name}",
+              "comments_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3/comments",
+              "events_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3/events",
+              "html_url": "https://github.com/KelvinNebula/github-agent-demo/issues/3",
+              "id": 4777420353,
+              "node_id": "I_kwDOTJhE1c8AAAABHMGmQQ",
+              "number": 3,
+              "title": "Weekly unassigned issue triage summary",
+              "user": {
+                "login": "KelvinNebula",
+                "id": 133503894,
+                "node_id": "U_kgDOB_Ublg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/133503894?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/KelvinNebula",
+                "html_url": "https://github.com/KelvinNebula",
+                "followers_url": "https://api.github.com/users/KelvinNebula/followers",
+                "following_url": "https://api.github.com/users/KelvinNebula/following{/other_user}",
+                "gists_url": "https://api.github.com/users/KelvinNebula/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/KelvinNebula/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/KelvinNebula/subscriptions",
+                "organizations_url": "https://api.github.com/users/KelvinNebula/orgs",
+                "repos_url": "https://api.github.com/users/KelvinNebula/repos",
+                "events_url": "https://api.github.com/users/KelvinNebula/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/KelvinNebula/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "labels": [
+                {
+                  "id": 11379340648,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpkL1aA",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/triage-summary",
+                  "name": "triage-summary",
+                  "color": "ededed",
+                  "default": false,
+                  "description": null
+                }
+              ],
+              "state": "open",
+              "locked": false,
+              "assignees": [],
+              "milestone": null,
+              "comments": 0,
+              "created_at": "2026-06-30T13:56:55Z",
+              "updated_at": "2026-06-30T13:56:55Z",
+              "closed_at": null,
+              "assignee": null,
+              "author_association": "OWNER",
+              "active_lock_reason": null,
+              "sub_issues_summary": {
+                "total": 0,
+                "completed": 0,
+                "percent_completed": 0
+              },
+              "issue_dependencies_summary": {
+                "blocked_by": 0,
+                "total_blocked_by": 0,
+                "blocking": 0,
+                "total_blocking": 0
+              },
+              "body": "## Weekly Triage Summary\n\n### high-priority\n- #2: Login timeout bug report\n\n### medium-priority\n- No issues found\n\n### low-priority\n- No issues found\n\n### other\n- #1: hello\n",
+              "closed_by": null,
+              "reactions": {
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3/reactions",
+                "total_count": 0,
+                "+1": 0,
+                "-1": 0,
+                "laugh": 0,
+                "hooray": 0,
+                "confused": 0,
+                "heart": 0,
+                "rocket": 0,
+                "eyes": 0
+              },
+              "timeline_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/3/timeline",
+              "performed_via_github_app": null,
+              "state_reason": null,
+              "pinned_comment": null
+            },
+            {
+              "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2",
+              "repository_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo",
+              "labels_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/labels{/name}",
+              "comments_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/comments",
+              "events_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/events",
+              "html_url": "https://github.com/KelvinNebula/github-agent-demo/issues/2",
+              "id": 4777414925,
+              "node_id": "I_kwDOTJhE1c8AAAABHMGRDQ",
+              "number": 2,
+              "title": "Login timeout bug report",
+              "user": {
+                "login": "KelvinNebula",
+                "id": 133503894,
+                "node_id": "U_kgDOB_Ublg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/133503894?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/KelvinNebula",
+                "html_url": "https://github.com/KelvinNebula",
+                "followers_url": "https://api.github.com/users/KelvinNebula/followers",
+                "following_url": "https://api.github.com/users/KelvinNebula/following{/other_user}",
+                "gists_url": "https://api.github.com/users/KelvinNebula/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/KelvinNebula/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/KelvinNebula/subscriptions",
+                "organizations_url": "https://api.github.com/users/KelvinNebula/orgs",
+                "repos_url": "https://api.github.com/users/KelvinNebula/repos",
+                "events_url": "https://api.github.com/users/KelvinNebula/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/KelvinNebula/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "labels": [
+                {
+                  "id": 11378639699,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpjhDUw",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/bug",
+                  "name": "bug",
+                  "color": "d73a4a",
+                  "default": true,
+                  "description": "Something isn't working"
+                },
+                {
+                  "id": 11379334809,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpkLemQ",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/high-priority",
+                  "name": "high-priority",
+                  "color": "ededed",
+                  "default": false,
+                  "description": null
+                }
+              ],
+              "state": "open",
+              "locked": false,
+              "assignees": [],
+              "milestone": null,
+              "comments": 0,
+              "created_at": "2026-06-30T13:56:18Z",
+              "updated_at": "2026-06-30T13:56:18Z",
+              "closed_at": null,
+              "assignee": null,
+              "author_association": "OWNER",
+              "active_lock_reason": null,
+              "sub_issues_summary": {
+                "total": 0,
+                "completed": 0,
+                "percent_completed": 0
+              },
+              "issue_dependencies_summary": {
+                "blocked_by": 0,
+                "total_blocked_by": 0,
+                "blocking": 0,
+                "total_blocking": 0
+              },
+              "body": "A bug report for the login timeout problem. Investigate authentication, connection, and timeout settings.",
+              "closed_by": null,
+              "reactions": {
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/reactions",
+                "total_count": 0,
+                "+1": 0,
+                "-1": 0,
+                "laugh": 0,
+                "hooray": 0,
+                "confused": 0,
+                "heart": 0,
+                "rocket": 0,
+                "eyes": 0
+              },
+              "timeline_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/2/timeline",
+              "performed_via_github_app": null,
+              "state_reason": null,
+              "pinned_comment": null
+            },
+            {
+              "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1",
+              "repository_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo",
+              "labels_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/labels{/name}",
+              "comments_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/comments",
+              "events_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/events",
+              "html_url": "https://github.com/KelvinNebula/github-agent-demo/issues/1",
+              "id": 4777373077,
+              "node_id": "I_kwDOTJhE1c8AAAABHMDtlQ",
+              "number": 1,
+              "title": "hello",
+              "user": {
+                "login": "KelvinNebula",
+                "id": 133503894,
+                "node_id": "U_kgDOB_Ublg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/133503894?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/KelvinNebula",
+                "html_url": "https://github.com/KelvinNebula",
+                "followers_url": "https://api.github.com/users/KelvinNebula/followers",
+                "following_url": "https://api.github.com/users/KelvinNebula/following{/other_user}",
+                "gists_url": "https://api.github.com/users/KelvinNebula/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/KelvinNebula/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/KelvinNebula/subscriptions",
+                "organizations_url": "https://api.github.com/users/KelvinNebula/orgs",
+                "repos_url": "https://api.github.com/users/KelvinNebula/repos",
+                "events_url": "https://api.github.com/users/KelvinNebula/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/KelvinNebula/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "labels": [
+                {
+                  "id": 11379291057,
+                  "node_id": "LA_kwDOTJhE1c8AAAACpkIzsQ",
+                  "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/automated",
+                  "name": "automated",
+                  "color": "ededed",
+                  "default": false,
+                  "description": null
+                }
+              ],
+              "state": "open",
+              "locked": false,
+              "assignees": [],
+              "milestone": null,
+              "comments": 0,
+              "created_at": "2026-06-30T13:51:20Z",
+              "updated_at": "2026-06-30T13:51:20Z",
+              "closed_at": null,
+              "assignee": null,
+              "author_association": "OWNER",
+              "active_lock_reason": null,
+              "sub_issues_summary": {
+                "total": 0,
+                "completed": 0,
+                "percent_completed": 0
+              },
+              "issue_dependencies_summary": {
+                "blocked_by": 0,
+                "total_blocked_by": 0,
+                "blocking": 0,
+                "total_blocking": 0
+              },
+              "body": "Autonomous agent created this issue from the provided instruction.",
+              "closed_by": null,
+              "reactions": {
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/reactions",
+                "total_count": 0,
+                "+1": 0,
+                "-1": 0,
+                "laugh": 0,
+                "hooray": 0,
+                "confused": 0,
+                "heart": 0,
+                "rocket": 0,
+                "eyes": 0
+              },
+              "timeline_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/1/timeline",
+              "performed_via_github_app": null,
+              "state_reason": null,
+              "pinned_comment": null
+            }
+          ]
+        },
+        {
+          "step": {
+            "name": "create_triage_summary_issue",
+            "summary_title": "Weekly unassigned issue triage summary",
+            "priority_labels": [
+              "high-priority",
+              "medium-priority",
+              "low-priority"
+            ]
+          },
+          "result": {
+            "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/5",
+            "repository_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo",
+            "labels_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/5/labels{/name}",
+            "comments_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/5/comments",
+            "events_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/5/events",
+            "html_url": "https://github.com/KelvinNebula/github-agent-demo/issues/5",
+            "id": 4777680753,
+            "node_id": "I_kwDOTJhE1c8AAAABHMWfcQ",
+            "number": 5,
+            "title": "Weekly unassigned issue triage summary",
+            "user": {
+              "login": "KelvinNebula",
+              "id": 133503894,
+              "node_id": "U_kgDOB_Ublg",
+              "avatar_url": "https://avatars.githubusercontent.com/u/133503894?v=4",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/KelvinNebula",
+              "html_url": "https://github.com/KelvinNebula",
+              "followers_url": "https://api.github.com/users/KelvinNebula/followers",
+              "following_url": "https://api.github.com/users/KelvinNebula/following{/other_user}",
+              "gists_url": "https://api.github.com/users/KelvinNebula/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/KelvinNebula/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/KelvinNebula/subscriptions",
+              "organizations_url": "https://api.github.com/users/KelvinNebula/orgs",
+              "repos_url": "https://api.github.com/users/KelvinNebula/repos",
+              "events_url": "https://api.github.com/users/KelvinNebula/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/KelvinNebula/received_events",
+              "type": "User",
+              "user_view_type": "public",
+              "site_admin": false
+            },
+            "labels": [
+              {
+                "id": 11379340648,
+                "node_id": "LA_kwDOTJhE1c8AAAACpkL1aA",
+                "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/labels/triage-summary",
+                "name": "triage-summary",
+                "color": "ededed",
+                "default": false,
+                "description": null
+              }
+            ],
+            "state": "open",
+            "locked": false,
+            "assignees": [],
+            "milestone": null,
+            "comments": 0,
+            "created_at": "2026-06-30T14:30:08Z",
+            "updated_at": "2026-06-30T14:30:08Z",
+            "closed_at": null,
+            "assignee": null,
+            "author_association": "OWNER",
+            "active_lock_reason": null,
+            "sub_issues_summary": {
+              "total": 0,
+              "completed": 0,
+              "percent_completed": 0
+            },
+            "issue_dependencies_summary": {
+              "blocked_by": 0,
+              "total_blocked_by": 0,
+              "blocking": 0,
+              "total_blocking": 0
+            },
+            "body": "## Weekly Triage Summary\n\n### high-priority\n- #4: Login timeout bug report\n- #2: Login timeout bug report\n\n### medium-priority\n- No issues found\n\n### low-priority\n- No issues found\n\n### other\n- #3: Weekly unassigned issue triage summary\n- #1: hello\n",
+            "closed_by": null,
+            "reactions": {
+              "url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/5/reactions",
+              "total_count": 0,
+              "+1": 0,
+              "-1": 0,
+              "laugh": 0,
+              "hooray": 0,
+              "confused": 0,
+              "heart": 0,
+              "rocket": 0,
+              "eyes": 0
+            },
+            "timeline_url": "https://api.github.com/repos/KelvinNebula/github-agent-demo/issues/5/timeline",
+            "performed_via_github_app": null,
+            "state_reason": null,
+            "pinned_comment": null
+          }
+        }
+      ],
+      "success": true,
+      "failed_steps": [],
+      "api_call_count": 3,
+      "execution_time_seconds": 2.58,
+      "reused_capability_count": 0,
+      "synthesized_capabilities": [],
+      "memory_updates": [],
+      "learning_signal": {
+        "api_call_count": 3,
+        "execution_time_seconds": 2.58,
+        "failure_count": 0,
+        "reused_capability_count": 0,
+        "previous_api_call_count": 3,
+        "previous_execution_time_seconds": 2.25,
+        "previous_failure_count": 0
+      }
+    }
+  ]
+}
